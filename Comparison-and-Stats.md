@@ -100,4 +100,6 @@ These results ran on a laptop with the following CPU: AMD Ryzen 5 3500U with Rad
 ![Chart](https://github.com/Unusual55/OOP-Ex3/blob/main/media/TSP_CHARTS.png)
 
 # Results
-We can see
+We can see form the charts and tables that even though Python is much faster in smaller graphs, Java is much more consistent in the times as the graph size grows.
+
+In addition some of the improvements to the Python version of the function is underlying code and compiler optimization.   
