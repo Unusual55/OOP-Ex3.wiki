@@ -1,3 +1,17 @@
+# Node
+
+This object represent a vertex in the graph. Every vertex has it's own unique id, which we implemented it as
+key and  3 real number coordinates x, y, z which represent it's location in a 3 dimensional space.
+Since we could get a Node who don't have any coordinates, we are using a Boolean variable which we call pos in order to know if the node has a position, if it does, then pos will become true, otherwise it will stay false.
+
+# Edge
+
+This class represent an edge in the graph. every edge is a unique pair of node's ids which represent the source vertex and the destination vertex.
+let e = (u, v) be an edge, then u is the source of the edge and v is the destination of the edge. 
+Since the Graph is Directed Weighted Graph, then every edge is unique: (u, v) is different from (v, u), and every edge have a weight
+
+# Graph
+
 This class represent the directed weighted graph data structure, G = (V, E) where G is graph object, V is the
 vertices, we implemented it as dictionary where the key of the node is the key, and it's value is the Node object
 that contain both it's key and it's 3 dimensional position.
