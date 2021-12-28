@@ -41,7 +41,7 @@ These results ran on a laptop with the following CPU: AMD Ryzen 5 3500U with Rad
 | 100000 Nodes | 46164  | 19857       | 10 sec 438 ms    | 548.3282672 | 26 sec 5 ms        | 548.3282672   |
 | 100000 Nodes | 30441  | 65854       | 11 sec 37 ms     | 563.4895482 | 26 sec 522 ms      | 563.4895482   |
 
-![Chart](https://github.com/Unusual55/OOP-Ex3/blob/main/media/SHORTESTPATH_SMALLGRAPHS.png)
+![Chart](https://github.com/Unusual55/OOP-Ex3/blob/main/media/SHORTESTPATH_CHARTS.png)
 
 # Centre
 
@@ -56,7 +56,7 @@ These results ran on a laptop with the following CPU: AMD Ryzen 5 3500U with Rad
 | 1000 Nodes  | 3 sec 10 ms      | 362         | 8 sec 810 ms       | (362, 1185.9594924690523)  |
 | 10000 Nodes | 9 min 49 sec     | 3846        | 37 min 19 sec      | (3846, 1832.1504410230123) |
 
-![Chart](https://github.com/Unusual55/OOP-Ex3/blob/main/media/CENTRE_SMALLGRAPHS.png)
+![Chart](https://github.com/Unusual55/OOP-Ex3/blob/main/media/CENTRE_CHARTS.png)
 
 # TSP
 
@@ -97,7 +97,7 @@ These results ran on a laptop with the following CPU: AMD Ryzen 5 3500U with Rad
 | 100000 Nodes | 97020, 92879, 54158, 72355, 47526, 10682, 45485, 10016, 87368, 89657, 56487, 31892, 31194, 78779, 37649, 99723, 23245, 44183, 99449, 3415, 45413, 22786, 37317, 8356, 6717, 77386, 4251, 28700, 39120, 88125, 73792, 23189, 6397, 2445, 83213, 12255, 56330, 76439, 67575, 78784, 13531, 94265, 91061, 45114, 42559, 29663, 54146, 69687, 81393, 52329 | 2 min 21 sec     | 22642.69148 | 9 min 23 sec       | 22012.54444         |
 | 100000 Nodes | 38113, 27715, 10302, 92642, 60486, 35477, 10431, 17387, 5147, 37602, 51180, 39153, 23860, 14945, 17423, 42382, 51839, 8960, 49823, 46351, 17955, 82293, 69854, 203, 2448, 36970, 74822, 57156, 5861, 76867, 34327, 61264, 9878, 26658, 64154, 70313, 18549, 28129, 30629, 86224, 95893, 11692, 61741, 48876, 96647, 20778, 37728, 38096, 29791, 54969  | 2 min 32 sec     | 21930.26656 | 4 min 34 sec       | 21814.10155         |
 
-![Chart](https://github.com/Unusual55/OOP-Ex3/blob/main/media/TSP_SMALLGRAPHS.png)
+![Chart](https://github.com/Unusual55/OOP-Ex3/blob/main/media/TSP_CHARTS.png)
 
 # Results
 We can see
