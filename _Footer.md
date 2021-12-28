@@ -1,0 +1,5 @@
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/load_smallgraphs.png)
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/Save_smallgraphs.png)
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/Load_largegraphs.png)
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/save_largegraphs.png)
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/save%20and%20load%20100k.png)
