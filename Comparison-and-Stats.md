@@ -98,6 +98,11 @@ These results ran on a laptop with the following CPU: AMD Ryzen 5 3500U with Rad
 | 100000 Nodes | 38113, 27715, 10302, 92642, 60486, 35477, 10431, 17387, 5147, 37602, 51180, 39153, 23860, 14945, 17423, 42382, 51839, 8960, 49823, 46351, 17955, 82293, 69854, 203, 2448, 36970, 74822, 57156, 5861, 76867, 34327, 61264, 9878, 26658, 64154, 70313, 18549, 28129, 30629, 86224, 95893, 11692, 61741, 48876, 96647, 20778, 37728, 38096, 29791, 54969  | 2 min 32 sec     | 21930.26656 | 4 min 34 sec       | 21814.10155         |
 
 ![Chart](https://github.com/Unusual55/OOP-Ex3/blob/main/media/TSP_CHARTS.png)
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/TSP_SMALL.png)
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/TSPK.png)
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/TSP10K.png)
+![](https://github.com/Unusual55/OOP-Ex3/blob/main/media/TSP100K.png)
+
 
 # Results
 We can see form the charts and tables that even though Python is much faster in smaller graphs, Java is much more consistent in the times as the graph size grows.
